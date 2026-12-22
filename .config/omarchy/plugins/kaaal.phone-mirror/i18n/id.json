@@ -1,0 +1,16 @@
+{
+  "title": "Mirror HP",
+  "tooltip.live": "Mirror HP: Aktif",
+  "tooltip.idle": "Mirror HP: Mati",
+  "status.live": "Mirroring aktif",
+  "status.ready": "Siap (%1)",
+  "status.noDevice": "Perangkat ADB tidak terdeteksi",
+  "section.resolution": "Resolusi Maksimal",
+  "res.native": "Asli",
+  "option.screenOff": "Matikan layar fisik HP",
+  "option.stayAwake": "Jaga HP tetap bangun",
+  "option.audio": "Teruskan audio ke laptop",
+  "option.alwaysOnTop": "Selalu di atas (Always on top)",
+  "action.start": "Mulai Mirroring",
+  "action.stop": "Hentikan Mirroring"
+}

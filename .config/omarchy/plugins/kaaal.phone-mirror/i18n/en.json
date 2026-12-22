@@ -1,0 +1,16 @@
+{
+  "title": "Phone Mirror",
+  "tooltip.live": "Phone Mirror: Active",
+  "tooltip.idle": "Phone Mirror: Off",
+  "status.live": "Mirroring active",
+  "status.ready": "Ready (%1)",
+  "status.noDevice": "No USB/ADB device",
+  "section.resolution": "Max Resolution",
+  "res.native": "Native",
+  "option.screenOff": "Turn phone screen off",
+  "option.stayAwake": "Keep device awake",
+  "option.audio": "Forward audio",
+  "option.alwaysOnTop": "Always on top",
+  "action.start": "Start Mirroring",
+  "action.stop": "Stop Mirroring"
+}

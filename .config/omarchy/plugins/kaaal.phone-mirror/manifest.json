@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "kaaal.phone-mirror",
+  "name": "Phone Mirror",
+  "version": "1.0.0",
+  "author": "kaaal",
+  "description": "Mirror and control your Android screen via scrcpy",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Phone Mirror",
+    "description": "Mirror your Android phone screen with screen-off, audio, and resolution controls",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
