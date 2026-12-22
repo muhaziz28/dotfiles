@@ -1,0 +1,20 @@
+{
+  "title": "Phone Webcam",
+  "tooltip.live": "Phone Webcam: Live (/dev/video10)",
+  "tooltip.idle": "Phone Webcam: Off",
+  "status.live": "Live on /dev/video10",
+  "status.ready": "Ready (%1)",
+  "status.noDevice": "No USB/ADB device",
+  "status.noV4l2": "Missing /dev/video10 (load v4l2loopback)",
+  "section.camera": "Camera",
+  "camera.front": "Front",
+  "camera.back": "Back",
+  "camera.wide": "Wide",
+  "section.resolution": "Resolution",
+  "section.fps": "Frame Rate",
+  "section.zoom": "Zoom",
+  "section.rotation": "Rotation",
+  "torch.label": "Flashlight (Back)",
+  "action.start": "Start Webcam",
+  "action.stop": "Stop Webcam"
+}

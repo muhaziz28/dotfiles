@@ -1,0 +1,20 @@
+{
+  "title": "Webcam HP",
+  "tooltip.live": "Webcam HP: Aktif (/dev/video10)",
+  "tooltip.idle": "Webcam HP: Mati",
+  "status.live": "Aktif di /dev/video10",
+  "status.ready": "Siap (%1)",
+  "status.noDevice": "Perangkat ADB tidak terdeteksi",
+  "status.noV4l2": "/dev/video10 belum ada (muat v4l2loopback)",
+  "section.camera": "Kamera",
+  "camera.front": "Depan",
+  "camera.back": "Belakang",
+  "camera.wide": "Wide",
+  "section.resolution": "Resolusi",
+  "section.fps": "FPS",
+  "section.zoom": "Zoom",
+  "section.rotation": "Rotasi",
+  "torch.label": "Lampu Flash (Belakang)",
+  "action.start": "Nyalakan Webcam",
+  "action.stop": "Matikan Webcam"
+}
